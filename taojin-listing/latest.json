@@ -1,0 +1,11 @@
+{
+  "productId": "taojin-listing",
+  "version": "7.14.1",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-listing/app-v7.14.1.asar.b64",
+  "size": 1983736,
+  "sha256": "e2a430045d6ffd728305ab11148964878bb100f2c8ed78517f16249d19e5fa38",
+  "notes": "v7.14.1 更新源改GitHub代发：以后新版软件里点检查更新自动升级，你不用上传文件；GitHub连不上自动试镜像和OSS兜底。",
+  "runtime": "electron-asar-v1",
+  "encoding": "base64",
+  "signature": "XUdBEOJURYrs2al/19mI3gS1fJPLVE/Lj2AIYgUNB0eSpKhBR6f9/HoxoqFDtb+Q3m2ILeLgIeiuADl/0eSoCA=="
+}
