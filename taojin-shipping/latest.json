@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "1.8.10",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.10.asar.b64",
-  "size": 635971,
-  "sha256": "b858972024b6fbc2a7237d1a792693b1cb37845e51ebfcb4a5d8e1ff8255874e",
-  "notes": "original-fs修复更新EISDIR：app.asar是文件，Electron普通fs当虚拟目录。含错图拉黑横幅闸门绑后回查。",
+  "version": "1.8.11",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.11.asar.b64",
+  "size": 636581,
+  "sha256": "d3c55c2500dee7abc1000c2f7de5f1b916999e1f353762b8e159be4242a166e7",
+  "notes": "只复制订单卡SKU货号TJ串，填入值日志校验一致",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "HVNrMUWRLkM7zc5tIru9TI3joTZhiTXTNDkhIYI/fuVqjC/XZviyYmb4iaTZkiqn9riPaNPBOQ3ge7VhD5d/Dw=="
+  "signature": "pjeN3LBJkv+MfMwQNWFxGdx8fT1+BPN8agTckcpytSpk0vxkcZGPNxGCW1u53L4+Kn61BgxT7q31iU7+nFCQBQ=="
 }
