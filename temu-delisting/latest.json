@@ -1,0 +1,11 @@
+{
+  "productId": "temu-delisting",
+  "version": "8.18.0",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/temu-delisting/app-V8.18.asar.b64",
+  "encoding": "base64",
+  "size": 913737,
+  "sha256": "ef5d2e1e7d32270fa9a15551cae14d06471f75e65820a7d3eb8d24949198ec0c",
+  "notes": "V8.18 一键更新改GitHub代发：双镜像兜底，OSS旧清单保留。",
+  "runtime": "electron-asar-v1",
+  "signature": "60HcfywIF3skPrwndIqnnVDabEGYpNv55f3Rs99XPRBr18sDUnoPla10sA3uUtMK64F0ONsJxFxfcW2cySc2Dw=="
+}
