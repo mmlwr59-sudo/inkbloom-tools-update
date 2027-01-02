@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "2.2.1",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.2.1.asar.b64",
-  "size": 348742,
-  "sha256": "536ab36e611d1e1d566bef9c6c56e3051eb70118e116184415568292b31f8a8d",
-  "notes": "V2.2.1布局修复：分隔线14px独立热区永远可见，控制区双向限位保证淘金页面至少160px，顶部恢复默认布局，非法保存位置启动重置，影子运行不会真实发货",
+  "version": "2.3.0",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.3.0.asar.b64",
+  "size": 387987,
+  "sha256": "6b3f0d1b5667812c6b5ed2869f7b0c1f48ddf18f0c2572c1e96e9700d5b174e3",
+  "notes": "V2.3.0本地图库索引：图库索引同步按钮进度停止，根目录第1页11文件夹逐个分页收集建本地索引增量补新图，历史单比对先查本地索引多命中证据不足无命中提示先同步，新单保留订单行弹窗，影子运行不会真实发货",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "LrdHPocCZyBMKbhjTTzuWW0gdGL2xriyg2hfT2J0hk1hbh1CR8gAWCGEcJ01QiWaxsSNieCOZyyGm542lE35AA=="
+  "signature": "L5XCa3kjNN9s44p0b8DA3MUo6QEBKae/YE+GjDeG6vSB4ssdu+sx2/kAhyQRNUtqdpsjlc9SEV0tNr80NG6nDQ=="
 }
