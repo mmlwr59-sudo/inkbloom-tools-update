@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "1.8.16",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.16.asar.b64",
-  "size": 704503,
-  "sha256": "7cfd630f4cc3412442cca89bbf2938b1b8ba04f6015bcacac0f3f1675dcb0c08",
-  "notes": "透视比对+无SKU货号兜底：菱形区域比对，无SKU成品绑定订单号不跨单复用不自动推",
+  "version": "1.8.17",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.17.asar.b64",
+  "size": 714438,
+  "sha256": "55ce682c711aefbda11ab19f1eea0562bc4513ebabd066232ac30a064d671447",
+  "notes": "成品按规格动态尺寸(60基准1254/80同DPI1672,2K4K保留高像素)+三绑定误拦修复(旧台账别的图号不拦新成品)",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "UDz2/KFlAgGD9ehwlBFrvfhWmOUmjwiLnWIf60PZmlhjitGSpcKMBkfgXjq8bNoPxMLPh5Cd5dSaFyu/JNPMBg=="
+  "signature": "NEEdMzdFcZ8E6PbJMQckKyUAhcb7DvJaILT5wvuBrtQfa5ittgdk7lM9GazTYv8X8U3uL42lFXlnp0XVaL/rAw=="
 }
