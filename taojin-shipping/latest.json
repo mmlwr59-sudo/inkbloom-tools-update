@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "2.3.2",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.3.2.asar.b64",
+  "version": "3.0.0",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v3.0.0.asar.b64",
   "encoding": "base64",
-  "size": 418420,
-  "sha256": "9fe157ca30d9e18717b49f6580c9b148344c807876f78593c6d8dfa8bc672b3c",
-  "notes": "V2.3.2修三故障：图库文件夹清单滚动分步收集并校验收全11个（不足报错不判未找到）、定向取图图号+图片名称双框搜索、校准比对撞上查单排队等待不跳过，影子运行不会真实发货",
+  "size": 473172,
+  "sha256": "ec4ebddddd9956d95bc1407e3cfa402ac898ff247755d73f50c653ac9758ddea",
+  "notes": "V3.0.0完整业务版：停止历史校准/全量同步/文件夹遍历，真实新单流水线取图比对作图上传绑图推工厂，L1-L4写入默认锁定单笔授权逐关放行",
   "runtime": "electron-asar-v1",
-  "signature": "2wGTs6sDw/SxTbPiYpC6eGoZnIb41zVkCFV7iqFjBtYwM0sVWKhPqcDvseFpEh29jJ3tLss4iOrl9MwYDOd+Dg=="
+  "signature": "cyUvCq5/0Z6QPrqaV1BMy+SXGuN/1szXxbYL4afqpeqyShU8nq0czQ08QpOrNDux2un/Y3wiWhcGgmaTR+E1Bg=="
 }
