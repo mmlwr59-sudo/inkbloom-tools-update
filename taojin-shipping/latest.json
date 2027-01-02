@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "1.8.15",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.15.asar.b64",
-  "size": 693284,
-  "sha256": "74e66c432c2b18d5ecbe8c1fcecb66afa074d365e8c03d0b39bd2fd3a8492ee6",
-  "notes": "抓图流程改对：先SKU货号图库搜原图再取订单大图比对",
+  "version": "1.8.16",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.16.asar.b64",
+  "size": 704503,
+  "sha256": "7cfd630f4cc3412442cca89bbf2938b1b8ba04f6015bcacac0f3f1675dcb0c08",
+  "notes": "透视比对+无SKU货号兜底：菱形区域比对，无SKU成品绑定订单号不跨单复用不自动推",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "Q5XBdPpOhhutkrQVBcgEH7W+SyPJpncilOjFcIMswnqxEdersFvMfhqozRUr3kQMbw4KZuz2dPZEq49YohUpBA=="
+  "signature": "UDz2/KFlAgGD9ehwlBFrvfhWmOUmjwiLnWIf60PZmlhjitGSpcKMBkfgXjq8bNoPxMLPh5Cd5dSaFyu/JNPMBg=="
 }
