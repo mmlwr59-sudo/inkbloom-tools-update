@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "2.1.1",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.1.1.asar.b64",
-  "size": 323157,
-  "sha256": "f7cf6a2c7398394e230d04e9926e1a39fea628d68b2af459f2758ee626eeab11",
-  "notes": "V2.1.1影子比对修复版：图库根目录搜不到逐文件夹遍历搜索，报告缩略图懒加载本地缓存不拉原图，影子运行不会真实发货",
+  "version": "2.1.2",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.1.2.asar.b64",
+  "size": 324910,
+  "sha256": "7ba10828d72bb44db2306846cf7e49338a9b975a7b82e27a810eed7b4619a73e",
+  "notes": "V2.1.2影子比对修复版：图库真实分页文字共N条数据兼容，文件夹清单收集不依赖总计稳定，诊断带页数卡片文件夹数总计原文，影子运行不会真实发货",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "rJBIPoSM2h1+/4FjTLxsLncn/7fhvIQ2GIeuIQKu5t1yGzJ8wsqogZCpmygynCIo4A6WwGgZgZPdx3ltSV0uCQ=="
+  "signature": "hX138cP3+8NoqSdrVOEi/uNWwMXoM71d8SEUViGemjyHEC/vCZkUZebLhJKiq7pa8RNMuBTBtK7o3orexfuiCw=="
 }
