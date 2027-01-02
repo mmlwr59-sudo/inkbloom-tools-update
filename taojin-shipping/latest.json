@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "2.3.0",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.3.0.asar.b64",
-  "size": 387987,
-  "sha256": "6b3f0d1b5667812c6b5ed2869f7b0c1f48ddf18f0c2572c1e96e9700d5b174e3",
-  "notes": "V2.3.0本地图库索引：图库索引同步按钮进度停止，根目录第1页11文件夹逐个分页收集建本地索引增量补新图，历史单比对先查本地索引多命中证据不足无命中提示先同步，新单保留订单行弹窗，影子运行不会真实发货",
-  "runtime": "electron-asar-v1",
+  "version": "2.3.1",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.3.1.asar.b64",
   "encoding": "base64",
-  "signature": "L5XCa3kjNN9s44p0b8DA3MUo6QEBKae/YE+GjDeG6vSB4ssdu+sx2/kAhyQRNUtqdpsjlc9SEV0tNr80NG6nDQ=="
+  "size": 410713,
+  "sha256": "da5d3c1284788fbb29ee0f55ff4532a5432b57d35aefcbf19a22e2532700ff91",
+  "notes": "V2.3.1定向取图：历史单比对索引唯一命中直达，无命中按货号根目录先搜再逐个文件夹图号搜索，进度显示第几个文件夹，唯一命中写回本地索引多命中证据不足全查完无命中才判未找到，全量图库索引同步保留，影子运行不会真实发货",
+  "runtime": "electron-asar-v1",
+  "signature": "BiUpxdx10hJVlTNkSq5UZGd7l+xHX4kP+tvascq1Ax9Vdth4W/ucmeyEb2hxy4yrm7dS40tegGVrskprBjQDAw=="
 }
