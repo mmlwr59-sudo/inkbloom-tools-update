@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "2.0.2",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.0.2.asar.b64",
-  "size": 208169,
-  "sha256": "dd83e6343b2f381be69ee6b64e4fbbc67a2bc1eff2d0246dbfb8db5aef99b8f8",
-  "notes": "V2.0.2实机校准版：真实只读查单+新订单微信通知，影子运行不会真实发货",
+  "version": "2.0.3",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v2.0.3.asar.b64",
+  "size": 223998,
+  "sha256": "95d203dd2e3c5cc9846b3ff29c87e2ee29a1816c29b6444b80d70fce9aa99169",
+  "notes": "V2.0.3实机校准版：新增历史订单校准扫描（只读诊断不通知不写台账），影子运行不会真实发货",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "hMpWwWiNw9Hnxrf9d19okSaeZysJgmND8fC/JP7RtKcc1eA2c7CXIIPvR5zF7dkIWzDg00NSBANuRWzf1qkvCg=="
+  "signature": "L9dNVTXCg8nqbOzvgoDc9NwRXSG0UUMxT6nvvcKTeHsz4vL7xixJf4Z3tLxiXkBju0sJfShrOpLh9XntwIgbAg=="
 }
