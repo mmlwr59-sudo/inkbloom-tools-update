@@ -1,11 +1,11 @@
 {
   "productId": "taojin-shipping",
-  "version": "1.8.13",
-  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.13.asar.b64",
-  "size": 680589,
-  "sha256": "aba562e7c48a1d7ef7e2964bdfe80d74ab37390a28490531e3341351e35870c9",
-  "notes": "定版防错：SKU只从订单行复制三绑定日志禁旧映射，比对达标自动作图防自比logo，成品验内容图号上传回读防重复，唯一任务ID异常拦截，防重复操作。",
+  "version": "1.8.14",
+  "url": "https://raw.githubusercontent.com/mmlwr59-sudo/inkbloom-tools-update/main/taojin-shipping/app-v1.8.14.asar.b64",
+  "size": 690395,
+  "sha256": "3595b1faeb1479645ce0c6d1dcd17fa7e48a7b8f8de2f8f18d45d5bdd4e04c8a",
+  "notes": "全自动图库找原图超时修复：分级超时+串行队列+阶段日志落盘",
   "runtime": "electron-asar-v1",
   "encoding": "base64",
-  "signature": "K3hyokQT4JuqrV/jsReRwpBTz2jURAg2bAb/9wAvMugmxYLhImPwqGunFK8V8gpmlqkmKJSURzbvGpxvVB/7AQ=="
+  "signature": "hOerfrozWzorz1T0xM0Mdjeh3GDhZJtvnVAS8PqKIsaDhdiJqsqzBcs1PoSgZJgvHhoZJDknaUSVc/G3i75nCA=="
 }
